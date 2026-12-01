@@ -1,16 +1,25 @@
-## Hi there 👋
+Olá, eu sou o Maurílio B. Costa 👋
 
-<!--
-**mauriliobcosta/Mauriliobcosta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 Estudante de Análise de Dados, transformando dados em informação útil.
 
-Here are some ideas to get you started:
+🛠️ Ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Projetos em destaque
+
+📓 NOME DO PROJETO EM PYTHON
+
+Análise feita no Google Colab com Pandas e Plotly.
+
+	•	Notebook: ver no GitHub
+	•	App: abrir no Streamlit
+
+📈 NOME DO DASHBOARD EM POWER BI
+
+Dashboard criado no Power BI.
+
+	•	Arquivo .pbix: baixar
+
+📫 Contato
+
+	•	LinkedIn: COLE_AQUI_O_LINK
+	•	GitHub: @Mauriliobcosta
